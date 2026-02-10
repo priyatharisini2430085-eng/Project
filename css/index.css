@@ -365,6 +365,8 @@ color: brown;
   padding: 80px 20px;
 }
 
+
+
 .form-container.compact {
   margin: auto;
   background: #fff;
@@ -593,5 +595,131 @@ textarea {
     transform: scale(1);
     opacity: 1;
   }
+}
+
+footer {
+  background: linear-gradient(135deg, #050b1a, #0b1228);
+  color: #fff;
+  padding: 50px 80px;   /* ⬅ reduced from big values */
+  font-size: 14px;
+}
+
+.site-footer {
+  background: linear-gradient(180deg, #0b0f1a 0%, #05070d 100%);
+  color: #d6d9e6;
+  /* padding: 80px 90px; */
+  margin-top: 120px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 60px;
+}
+
+/* HEADINGS */
+.footer-col h4 {
+  color: #ffffff;
+  font-size: 13px;
+  letter-spacing: 1.8px;
+  margin-bottom: 18px;
+  text-transform: uppercase;
+}
+
+/* LINKS */
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #bfc4ff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ffffff;
+}
+
+/* NEWSLETTER */
+.footer-col h3 {
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.subscribe-box {
+   display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 24px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #11162b;
+
+}
+
+.subscribe-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 16px;
+  color: #ffffff;
+  font-size: 14px;
+  outline: none;
+}
+
+.subscribe-box input::placeholder {
+  color: #7f86ff;
+}
+
+.subscribe-box button {
+ background: #1f5bff;
+  border: none;
+  color: #ffffff;
+  padding: 0 26px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  height: 52px;
+  white-space: nowrap;
+}
+
+.subscribe-box button:hover {
+  background: #003cff;
+}
+
+/* CONTACT */
+.contact p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.social-icons img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #11162b;
+  padding: 7px;
+  transition: all 0.3s ease;
+}
+
+.social-icons img:hover {
+  background: #1f5bff;
+  transform: translateY(-3px);
 }
 
